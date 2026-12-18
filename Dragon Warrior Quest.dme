@@ -1,0 +1,67 @@
+// DM Environment file for Dragon Warrior Quest.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: S_ADMIN2.DM
+DIR:
+MAP_ICON_TYPE: 1
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include <deadron\characterhandling\characterhandling.dme>
+#include "accessory.dm"
+#include "areamusic.dm"
+#include "ARMOR.DM"
+#include "ATLAN.DM"
+#include "atlan_ryuzakcave.dm"
+#include "atlan_tazman_cave.dm"
+#include "BANK.DM"
+#include "BATTLE.DM"
+#include "battleturfs.dm"
+#include "bookstore.dm"
+#include "classchange.dm"
+#include "createcharacter.dm"
+#include "DEATH.DM"
+#include "dharmashrine.dm"
+#include "DOORS.DM"
+#include "Dragon Warrior Quest.dm"
+#include "dwq menu.dm"
+#include "FORESTIA.DM"
+#include "GUILD.DM"
+#include "guildlogin.dm"
+#include "HELMET.DM"
+#include "ITEMS.DM"
+#include "LEVELUP.DM"
+#include "LOGIN.DM"
+#include "MAGIC.DM"
+#include "MOBS.DM"
+#include "monstermobs.dm"
+#include "mountainia.dm"
+#include "MOVEMENT.DM"
+#include "NEWEQUIP.DM"
+#include "PKING.DM"
+#include "rubiuscastle.dm"
+#include "RUYZAK.DM"
+#include "S_ADMIN2.DM"
+#include "shelville.dm"
+#include "SHIELD.DM"
+#include "shopkeepers.dm"
+#include "statpanels.dm"
+#include "TAZMAN.DM"
+#include "TURF.DM"
+#include "VAR.DM"
+#include "VERBS.DM"
+#include "WEAPONS.DM"
+#include "MAP.DMP"
+// END_INCLUDE
+
