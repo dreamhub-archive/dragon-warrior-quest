@@ -20,4 +20,6 @@ Classes are gated rather than cosmetic: the code checks what each one is allowed
 **Browse it with sprite previews and in-page file viewing:**
 https://archive.atomixentertainment.org/dragon-warrior-quest
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
