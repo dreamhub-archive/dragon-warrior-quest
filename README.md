@@ -18,7 +18,7 @@ Classes are gated rather than cosmetic: the code checks what each one is allowed
 | **Contents** | 46 source files · 1 map · 62 icon sheets · 32 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/dragon-warrior-quest
+https://atomixentertainment.org/dragon-warrior-quest
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
